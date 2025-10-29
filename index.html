@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Code Analyzer - Dracula Theme</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="container">
+    <div class="info-banner">
+      <div class="info-item">
+        <span class="info-icon">⚡</span>
+        <span>powered by <span id="modelName" class="highlight-text">--</span></span>
+      </div>
+      <div class="info-item">
+        <span class="info-icon">💻</span>
+        <span>made with <span class="highlight-text">❤️</span> by
+          <a href="https://github.com/DevGabrielCoelho" target="_blank" class="author-link">Gabriel Coelho</a>,
+        </span>
+        <span>
+          <a href="https://github.com/DevGabrielCoelho" target="_blank" class="author-link">Gabriella Daniele</a>,
+        </span>
+        <span>
+          <a href="https://github.com/DevGabrielCoelho" target="_blank" class="author-link">Diogo</a>,
+        </span>
+        <span> and 
+          <a href="https://github.com/DevGabrielCoelho" target="_blank" class="author-link">Carlos Eduardo</a>
+        </span>
+      </div>
+    </div>
+    <div class="output-section">
+      <div id="output">
+        <div class="empty-state">
+          <p>Nenhuma análise ainda</p>
+          <p style="font-size: 0.9rem;">Cole seu código e clique em "Analisar Código"</p>
+        </div>
+      </div>
+      <div class="loading" id="loading">
+        <div class="spinner"></div>
+        <p>Analisando seu código...</p>
+      </div>
+    </div>
+
+    <div style="position:absolute;top:35%;left:50%;transform:translate(-50%,-50%);z-index:-1;pointer-events:none;">
+      <div class="empty-state-icon" style="font-size:150px;opacity:0.1;">{/}</div>
+    </div>
+    <div class="input-section">
+      <textarea id="codeInput"
+        placeholder="// Cole seu código aqui para análise&#10;function exemplo() {&#10;    console.log('Hello World');&#10;}"></textarea>
+      <div class="char-counter">
+        <span id="charCount">0</span> / 500 caracteres
+      </div>
+      <button id="analyzeBtn" onclick="analyzeCode()">Analisar Código</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>

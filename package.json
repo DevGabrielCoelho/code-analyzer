@@ -1,0 +1,16 @@
+{
+  "name": "gpt-code-analyzer",
+  "version": "1.0.0",
+  "description": "Exemplo: enviar código para um modelo GPT e receber um JSON one-line explicando trechos",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "openai": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
